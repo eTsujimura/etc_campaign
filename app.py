@@ -23,8 +23,8 @@ current_count = count_response.count or 0
 # =====================
 # Display
 # =====================
-st.title("新しい愛車に新しい一着をキャンペーン受付状況")
-st.warning("対象モデル : 全ての３気筒モデル")
+st.title("中型シリーズお乗り換えキャンペーン")
+st.warning("対象モデル : T40除く")
 
 
 cnt = f"**{current_count} / {MAX_LIMIT}**"
@@ -89,9 +89,10 @@ if accepting:
                 st.write(f"✅ 受付番号：**{receipt_id}**")
                 st.write(f"VIN：{vin}")
                 st.write(f"受付日時：{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
-                st.write("専用フォームに受付番号を記載して発注して下さい。")
+                st.write("クレジットノート発行依頼書に受付番号を記載して、必要書類と一緒に申請してください。")
                 st.write("登録の確認はこのページの下記「登録内容一覧」をご確認ください。")
-                st.write("誤り・問題等ございましたらTMJまでご連絡ください。")
+                st.write("尚、受付番号に関わらず、車両登録完了後にクレジットノート発行依頼書にて申請があった時点でキャンペーン適用と致します。")
+                st.write("ご不明な点等ございましたら、TMJまでご連絡ください。")
 
                 if st.button("OK(リロード)"):
                     st.rerun()
